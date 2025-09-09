@@ -7,7 +7,7 @@ function Entry() {
 
     <div className="entry">
         <p className="bsd">בס"ד</p>
-        <img src="Images/photo-entry-elsa-dan.webp" className="photo-entry" />
+        <img src="Images/elsa-dan-entry.jpg" className="photo-entry" />
         <img src="Images/logo-elsa-dan.webp" className="entry-logo" />
         <Countdown />
         <Link to='/home' className="entry-link">Voir l'invitation</Link>

@@ -15,6 +15,7 @@ function HomeWithChabat() {
       <Chabat />
       <Response />
       <Eta />
+      <img src="Images/elsa-dan-fin.webp" className="img-fin" />
       <a target="_blank" href="https://azmana.fr" className="azmana-link">Réalisé avec amour par Azmana</a>
     </div>
 

@@ -689,6 +689,24 @@
     margin-bottom: 20px;
 }
 
+.code-promo{
+    height: 100%;
+    width: 80%;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.code-promo a{
+    color: #857667;
+    font-family: "Lora";
+    font-size: 15px;
+    font-style: italic;
+}
+
 
 /* Reponse */
 
@@ -937,6 +955,12 @@ form button {
     margin-top: 10px;
 }
 
+.img-fin{
+    height: 100%;
+    width: 100%;
+    object-fit: contain;
+    margin-bottom: 30px;
+}
 
 .azmana-link{
     display: block;

@@ -31,6 +31,10 @@ function Chabat() {
           <motion.p initial={{ scale: 0 }} whileInView={{ scale: 1 }} transition={{ duration: 1, ease: "easeOut" }} className="chabat-endroit">AU LEONARDO PLAZA <br /> KIKAR HATSMAOUT <br /> NETANYA</motion.p>
           <Waze lat={32.3318} long={34.8517} text={'Itineraire Waze'} />
           <SaveTheDate saveTheDate={[2025, 11, 28, 18, 30]} text={'Ajouter au calendrier'} />
+          <div className="code-promo">
+            <a href="https://www.leonardo-hotels.com">Réserver au Leonardo</a>
+            <p>Code promo : DRAY25</p>
+          </div>
       </div>
     </div>
 
