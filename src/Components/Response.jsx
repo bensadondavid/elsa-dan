@@ -64,6 +64,7 @@ function Response() {
             if(response.ok){
                 alert('Merci pour votre réponse !')
                 setFormData({
+                    type : 'with-chabat',
                     firstName : '',
                     lastName : '',
                     presence : '',

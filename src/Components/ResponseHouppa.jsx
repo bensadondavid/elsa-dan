@@ -58,6 +58,7 @@ function ResponseHouppa() {
             if(response.ok){
                 alert('Merci pour votre réponse !')
                 setFormData({
+                    type : "without-chabat",
                     firstName : '',
                     lastName : '',
                     presence : '',
